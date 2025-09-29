@@ -61,7 +61,7 @@
             txtDisplay.ForeColor = Color.White;
             txtDisplay.Location = new Point(12, 23);
             txtDisplay.Name = "txtDisplay";
-            txtDisplay.Size = new Size(653, 74);
+            txtDisplay.Size = new Size(953, 74);
             txtDisplay.TabIndex = 0;
             // 
             // btn7
@@ -342,7 +342,7 @@
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Lavender;
-            ClientSize = new Size(677, 524);
+            ClientSize = new Size(977, 501);
             Controls.Add(btnResult);
             Controls.Add(btnCloseParenthesis);
             Controls.Add(btnPow);
