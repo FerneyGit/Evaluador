@@ -44,9 +44,6 @@ public class ExpressionEvaluator
                     }
                 }
             }
-            else
-            {
-                postfix += item;
             }
         }
         while (stack.Count > 0)
