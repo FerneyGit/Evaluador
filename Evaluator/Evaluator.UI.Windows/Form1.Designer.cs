@@ -55,7 +55,7 @@
             // txtDisplay
             // 
             txtDisplay.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            txtDisplay.BackColor = Color.Black;
+            txtDisplay.BackColor = Color.DarkSlateBlue;
             txtDisplay.BorderStyle = BorderStyle.None;
             txtDisplay.Font = new Font("Century Gothic", 36F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtDisplay.ForeColor = Color.White;
@@ -66,7 +66,7 @@
             // 
             // btn7
             // 
-            btn7.BackColor = Color.DarkOrange;
+            btn7.BackColor = Color.SlateBlue;
             btn7.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn7.ForeColor = SystemColors.ButtonHighlight;
             btn7.Location = new Point(12, 174);
@@ -79,7 +79,7 @@
             // 
             // btn8
             // 
-            btn8.BackColor = Color.DarkOrange;
+            btn8.BackColor = Color.SlateBlue;
             btn8.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn8.ForeColor = SystemColors.ButtonHighlight;
             btn8.Location = new Point(104, 174);
@@ -92,7 +92,7 @@
             // 
             // btn9
             // 
-            btn9.BackColor = Color.DarkOrange;
+            btn9.BackColor = Color.SlateBlue;
             btn9.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn9.ForeColor = SystemColors.ButtonHighlight;
             btn9.Location = new Point(196, 174);
@@ -105,7 +105,7 @@
             // 
             // btn6
             // 
-            btn6.BackColor = Color.DarkOrange;
+            btn6.BackColor = Color.SlateBlue;
             btn6.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn6.ForeColor = SystemColors.ButtonHighlight;
             btn6.Location = new Point(196, 238);
@@ -118,7 +118,7 @@
             // 
             // btn5
             // 
-            btn5.BackColor = Color.DarkOrange;
+            btn5.BackColor = Color.SlateBlue;
             btn5.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn5.ForeColor = SystemColors.ButtonHighlight;
             btn5.Location = new Point(104, 238);
@@ -131,7 +131,7 @@
             // 
             // btn4
             // 
-            btn4.BackColor = Color.DarkOrange;
+            btn4.BackColor = Color.SlateBlue;
             btn4.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn4.ForeColor = SystemColors.ButtonHighlight;
             btn4.Location = new Point(12, 238);
@@ -144,7 +144,7 @@
             // 
             // btn3
             // 
-            btn3.BackColor = Color.DarkOrange;
+            btn3.BackColor = Color.SlateBlue;
             btn3.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn3.ForeColor = SystemColors.ButtonHighlight;
             btn3.Location = new Point(196, 302);
@@ -157,7 +157,7 @@
             // 
             // btn2
             // 
-            btn2.BackColor = Color.DarkOrange;
+            btn2.BackColor = Color.SlateBlue;
             btn2.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn2.ForeColor = SystemColors.ButtonHighlight;
             btn2.Location = new Point(104, 302);
@@ -170,7 +170,7 @@
             // 
             // btn1
             // 
-            btn1.BackColor = Color.DarkOrange;
+            btn1.BackColor = Color.SlateBlue;
             btn1.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn1.ForeColor = SystemColors.ButtonHighlight;
             btn1.Location = new Point(12, 302);
@@ -183,7 +183,7 @@
             // 
             // btnDot
             // 
-            btnDot.BackColor = Color.DarkOrange;
+            btnDot.BackColor = Color.DarkSlateBlue;
             btnDot.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDot.ForeColor = SystemColors.ButtonHighlight;
             btnDot.Location = new Point(104, 366);
@@ -196,7 +196,7 @@
             // 
             // btn0
             // 
-            btn0.BackColor = Color.DarkOrange;
+            btn0.BackColor = Color.SlateBlue;
             btn0.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn0.ForeColor = SystemColors.ButtonHighlight;
             btn0.Location = new Point(12, 366);
@@ -209,7 +209,7 @@
             // 
             // btnDivide
             // 
-            btnDivide.BackColor = Color.DarkOrange;
+            btnDivide.BackColor = Color.DarkSlateBlue;
             btnDivide.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDivide.ForeColor = SystemColors.ButtonHighlight;
             btnDivide.Location = new Point(196, 110);
@@ -222,7 +222,7 @@
             // 
             // btnC
             // 
-            btnC.BackColor = Color.DarkOrange;
+            btnC.BackColor = Color.DarkSlateBlue;
             btnC.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnC.ForeColor = SystemColors.ButtonHighlight;
             btnC.Location = new Point(104, 110);
@@ -235,7 +235,7 @@
             // 
             // btnAC
             // 
-            btnAC.BackColor = Color.DarkOrange;
+            btnAC.BackColor = Color.DarkSlateBlue;
             btnAC.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnAC.ForeColor = SystemColors.ButtonHighlight;
             btnAC.Location = new Point(12, 110);
@@ -248,7 +248,7 @@
             // 
             // btnMultiply
             // 
-            btnMultiply.BackColor = Color.DarkOrange;
+            btnMultiply.BackColor = Color.DarkSlateBlue;
             btnMultiply.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnMultiply.ForeColor = SystemColors.ButtonHighlight;
             btnMultiply.Location = new Point(288, 110);
@@ -261,7 +261,7 @@
             // 
             // btnOpenParenthesis
             // 
-            btnOpenParenthesis.BackColor = Color.DarkOrange;
+            btnOpenParenthesis.BackColor = Color.DarkSlateBlue;
             btnOpenParenthesis.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnOpenParenthesis.ForeColor = SystemColors.ButtonHighlight;
             btnOpenParenthesis.Location = new Point(288, 302);
@@ -274,7 +274,7 @@
             // 
             // btnMinus
             // 
-            btnMinus.BackColor = Color.DarkOrange;
+            btnMinus.BackColor = Color.DarkSlateBlue;
             btnMinus.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnMinus.ForeColor = SystemColors.ButtonHighlight;
             btnMinus.Location = new Point(288, 238);
@@ -287,7 +287,7 @@
             // 
             // btnPlus
             // 
-            btnPlus.BackColor = Color.DarkOrange;
+            btnPlus.BackColor = Color.DarkSlateBlue;
             btnPlus.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnPlus.ForeColor = SystemColors.ButtonHighlight;
             btnPlus.Location = new Point(288, 174);
@@ -300,7 +300,7 @@
             // 
             // btnPow
             // 
-            btnPow.BackColor = Color.DarkOrange;
+            btnPow.BackColor = Color.DarkSlateBlue;
             btnPow.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnPow.ForeColor = SystemColors.ButtonHighlight;
             btnPow.Location = new Point(196, 366);
@@ -313,7 +313,7 @@
             // 
             // btnCloseParenthesis
             // 
-            btnCloseParenthesis.BackColor = Color.DarkOrange;
+            btnCloseParenthesis.BackColor = Color.DarkSlateBlue;
             btnCloseParenthesis.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnCloseParenthesis.ForeColor = SystemColors.ButtonHighlight;
             btnCloseParenthesis.Location = new Point(288, 366);
@@ -326,7 +326,7 @@
             // 
             // btnResult
             // 
-            btnResult.BackColor = Color.DarkOrange;
+            btnResult.BackColor = Color.DarkSlateBlue;
             btnResult.Font = new Font("Century Gothic", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnResult.ForeColor = SystemColors.ButtonHighlight;
             btnResult.Location = new Point(12, 430);
@@ -341,6 +341,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Lavender;
             ClientSize = new Size(677, 524);
             Controls.Add(btnResult);
             Controls.Add(btnCloseParenthesis);

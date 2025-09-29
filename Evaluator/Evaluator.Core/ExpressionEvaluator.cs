@@ -1,4 +1,6 @@
-﻿namespace Evaluator.Core;
+﻿using System.Globalization;
+
+namespace Evaluator.Core;
 
 public class ExpressionEvaluator
 {
@@ -11,46 +13,72 @@ public class ExpressionEvaluator
     private static string InfixToPostfix(string infix)
     {
         var stack = new Stack<char>();
-        var postfix = string.Empty;
-        foreach (char item in infix)
+        var postfixBuilder = new System.Text.StringBuilder();
+
+        int i = 0;
+        int n = infix.Length;
+
+        bool IsOp(char c) => IsOperator(c);
+
+        while (i < n)
         {
-            if (IsOperator(item))
+            char c = infix[i];
+
+            if (char.IsWhiteSpace(c))
             {
-                if (item == ')')
+                i++;
+                continue;
+            }
+
+            if (char.IsDigit(c) || c == '.')
+            {
+                int j = i;
+                while (j < n && (char.IsDigit(infix[j]) || infix[j] == '.')) j++;
+                var number = infix.Substring(i, j - i);
+                if (postfixBuilder.Length > 0) postfixBuilder.Append(' ');
+                postfixBuilder.Append(number);
+                i = j;
+                continue;
+            }
+
+            if (IsOp(c))
+            {
+                if (c == ')')
                 {
-                    do
+                    while (stack.Count > 0 && stack.Peek() != '(')
                     {
-                        postfix += stack.Pop();
-                    } while (stack.Peek() != '(');
-                    stack.Pop();
+                        postfixBuilder.Append(' ');
+                        postfixBuilder.Append(stack.Pop());
+                    }
+                    if (stack.Count > 0 && stack.Peek() == '(') stack.Pop();
+                }
+                else if (c == '(')
+                {
+                    stack.Push(c);
                 }
                 else
                 {
-                    if (stack.Count > 0)
+                    while (stack.Count > 0 && IsOp(stack.Peek()) &&
+                           ((PriorityStack(stack.Peek()) > PriorityStack(c)) ||
+                            (PriorityStack(stack.Peek()) == PriorityStack(c) && c != '^')))
                     {
-                        if (PriorityInfix(item) > PriorityStack(stack.Peek()))
-                        {
-                            stack.Push(item);
-                        }
-                        else
-                        {
-                            postfix += stack.Pop();
-                            stack.Push(item);
-                        }
+                        postfixBuilder.Append(' ');
+                        postfixBuilder.Append(stack.Pop());
                     }
-                    else
-                    {
-                        stack.Push(item);
-                    }
+                    stack.Push(c);
                 }
             }
-            }
+
+            i++;
         }
+
         while (stack.Count > 0)
         {
-            postfix += stack.Pop();
+            postfixBuilder.Append(' ');
+            postfixBuilder.Append(stack.Pop());
         }
-        return postfix;
+
+        return postfixBuilder.ToString().Trim();
     }
 
     private static bool IsOperator(char item) => item is '^' or '/' or '*' or '%' or '+' or '-' or '(' or ')';
@@ -76,17 +104,19 @@ public class ExpressionEvaluator
     private static double Calulate(string postfix)
     {
         var stack = new Stack<double>();
-        foreach (char item in postfix)
+        var tokens = postfix.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+
+        foreach (var token in tokens)
         {
-            if (IsOperator(item))
+            if (token.Length == 1 && IsOperator(token[0]))
             {
                 var op2 = stack.Pop();
                 var op1 = stack.Pop();
-                stack.Push(Calulate(op1, item, op2));
+                stack.Push(Calulate(op1, token[0], op2));
             }
             else
             {
-                stack.Push(Convert.ToDouble(item.ToString()));
+                stack.Push(double.Parse(token, CultureInfo.InvariantCulture));
             }
         }
         return stack.Peek();
